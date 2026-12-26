@@ -13,4 +13,4 @@ Game Development · Interactive Content · UI/UX
 - Unity / C#
 - JavaScript / HTML / CSS
 - Figma
-- Git / Plastic SCM
+- Git / Unity Version Control
